@@ -1,5 +1,10 @@
 # @gravity-ui/eslint-config
 
+## Requirements
+
+- Node.js `^22.18.0 || >=24.11.0`.
+- If your project has a Babel configuration, its presets and plugins must support Babel 8.
+
 ## Install
 
 ```

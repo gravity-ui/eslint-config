@@ -8,6 +8,9 @@
   ],
   "license": "MIT",
   "type": "module",
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
   "main": "./index.js",
   "types": "./types/index.d.ts",
   "files": [
@@ -80,9 +83,9 @@
     "prepublishOnly": "npm run -s build"
   },
   "dependencies": {
-    "@babel/core": "^7.26.10",
-    "@babel/eslint-parser": "^7.27.0",
-    "@babel/preset-react": "^7.26.3",
+    "@babel/core": "^8.1.4",
+    "@babel/eslint-parser": "^8.1.2",
+    "@babel/preset-react": "^8.0.1",
     "@eslint/js": "^9.23.0",
     "@stylistic/eslint-plugin": "^4.2.0",
     "@typescript-eslint/eslint-plugin": "^8.57.0",
