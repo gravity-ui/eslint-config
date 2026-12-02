@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.3.3](https://github.com/gravity-ui/eslint-config/compare/v4.3.2...v4.3.3) (2026-12-02)
+
+
+### chore
+
+* bump version ([3633d19](https://github.com/gravity-ui/eslint-config/commit/3633d1922cf7ca239642e78d33e651e740c68c58))
+* bump version ([aa44730](https://github.com/gravity-ui/eslint-config/commit/aa44730d00d3a14e57591b2c93a17930d8fae70a))
+
 ## [4.3.2](https://github.com/gravity-ui/eslint-config/compare/v4.3.1...v4.3.2) (2026-06-30)
 
 
