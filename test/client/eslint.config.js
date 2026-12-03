@@ -10,6 +10,7 @@ export default [
     ...a11yConfig,
     ...importConfig,
     ...prettierConfig,
+    {files: ['**/*.jsx']},
     {
         rules: {
             'react-hooks/exhaustive-deps': 'error',
