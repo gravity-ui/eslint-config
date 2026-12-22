@@ -2,7 +2,7 @@ import stylisticPlugin from '@stylistic/eslint-plugin';
 import typescriptPlugin from '@typescript-eslint/eslint-plugin';
 import typescriptParser from '@typescript-eslint/parser';
 import {createTypeScriptImportResolver} from 'eslint-import-resolver-typescript';
-import {createNodeResolver, importX} from 'eslint-plugin-import';
+import {createNodeResolver, importX} from 'eslint-plugin-import-x';
 import jsdocPlugin from 'eslint-plugin-jsdoc';
 
 import {ERROR, OFF, WARNING} from './constants.js';

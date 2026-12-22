@@ -1,6 +1,6 @@
 import babelParser from '@babel/eslint-parser';
 import eslintPlugin from '@eslint/js';
-import {createNodeResolver, importX} from 'eslint-plugin-import';
+import {createNodeResolver, importX} from 'eslint-plugin-import-x';
 import jsdocPlugin from 'eslint-plugin-jsdoc';
 import globals from 'globals';
 
