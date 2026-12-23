@@ -1,7 +1,8 @@
 import stylisticPlugin from '@stylistic/eslint-plugin';
 import typescriptPlugin from '@typescript-eslint/eslint-plugin';
 import typescriptParser from '@typescript-eslint/parser';
-import importPlugin from 'eslint-plugin-import';
+import {createTypeScriptImportResolver} from 'eslint-import-resolver-typescript';
+import {createNodeResolver, importX} from 'eslint-plugin-import-x';
 import jsdocPlugin from 'eslint-plugin-jsdoc';
 
 import {ERROR, OFF, WARNING} from './constants.js';
@@ -17,7 +18,7 @@ const typescriptConfig = [
             // @ts-expect-error some mess with types in plugin
             '@typescript-eslint': typescriptPlugin,
             stylistic: stylisticPlugin,
-            import: importPlugin,
+            import: importX,
             jsdoc: jsdocPlugin,
         },
         rules: {
@@ -123,13 +124,10 @@ const typescriptConfig = [
     },
     {
         settings: {
-            'import/parsers': {
+            'import-x/parsers': {
                 '@typescript-eslint/parser': ['.ts', '.mts', '.cts', '.tsx', '.mtsx', '.ctsx'],
             },
-            'import/resolver': {
-                typescript: true,
-                node: true,
-            },
+            'import-x/resolver-next': [createTypeScriptImportResolver(), createNodeResolver()],
         },
     },
 ];

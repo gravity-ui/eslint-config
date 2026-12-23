@@ -1,46 +1,34 @@
-import reactPlugin from 'eslint-plugin-react';
+import {fileURLToPath} from 'node:url';
+
+import reactPlugin from '@eslint-react/eslint-plugin';
 import reactHooksPlugin from 'eslint-plugin-react-hooks';
 
-import {OFF, WARNING} from './constants.js';
+import {ERROR, OFF, WARNING} from './constants.js';
 
 /** @type {import('eslint').Linter.Config[]} */
 const reactConfig = [
-    reactPlugin.configs.flat.recommended,
-    reactHooksPlugin.configs['recommended-latest'],
+    reactPlugin.configs.recommended,
     {
+        plugins: reactHooksPlugin.configs.flat.recommended.plugins,
+        rules: {
+            // Keep the existing Hooks rules and their rule IDs without duplicate reports.
+            '@eslint-react/rules-of-hooks': OFF,
+            '@eslint-react/exhaustive-deps': OFF,
+            'react-hooks/rules-of-hooks': ERROR,
+            'react-hooks/exhaustive-deps': WARNING,
+        },
+    },
+    {
+        files: ['**/*.jsx'],
         languageOptions: {
             parserOptions: {
                 ecmaFeatures: {
                     jsx: true,
                 },
                 babelOptions: {
-                    presets: ['@babel/preset-react'],
+                    presets: [fileURLToPath(import.meta.resolve('@babel/preset-react'))],
                 },
             },
-        },
-        settings: {
-            react: {
-                version: 'detect',
-            },
-        },
-    },
-    {
-        files: ['**/*.ts', '**/*.mts', '**/*.cts', '**/*.tsx', '**/*.mtsx', '**/*.ctsx'],
-        rules: {
-            'react/prop-types': OFF,
-            'react/sort-comp': [
-                WARNING,
-                {
-                    order: [
-                        'static-variables',
-                        'static-methods',
-                        'instance-variables',
-                        'lifecycle',
-                        'render',
-                        'everything-else',
-                    ],
-                },
-            ],
         },
     },
 ];

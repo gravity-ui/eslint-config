@@ -1,6 +1,6 @@
 import babelParser from '@babel/eslint-parser';
 import eslintPlugin from '@eslint/js';
-import importPlugin from 'eslint-plugin-import';
+import {createNodeResolver, importX} from 'eslint-plugin-import-x';
 import jsdocPlugin from 'eslint-plugin-jsdoc';
 import globals from 'globals';
 
@@ -23,12 +23,10 @@ const baseConfig = [
             },
         },
         plugins: {
-            import: importPlugin,
+            import: importX,
         },
         settings: {
-            'import/resolver': {
-                node: true,
-            },
+            'import-x/resolver-next': [createNodeResolver()],
         },
         rules: {
             // Possible Errors
