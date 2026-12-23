@@ -18,8 +18,8 @@ const reactConfig = [
             'react-hooks/exhaustive-deps': WARNING,
         },
     },
-    {files: ['**/*.jsx']},
     {
+        files: ['**/*.jsx'],
         languageOptions: {
             parserOptions: {
                 ecmaFeatures: {
