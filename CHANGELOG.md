@@ -1,5 +1,16 @@
 # Changelog
 
+## [5.0.0](https://github.com/gravity-ui/eslint-config/compare/v4.3.3...v5.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* upgrade ESLint to v10 and Babel to v8 ([#57](https://github.com/gravity-ui/eslint-config/issues/57))
+
+### Features
+
+* upgrade ESLint to v10 and Babel to v8 ([#57](https://github.com/gravity-ui/eslint-config/issues/57)) ([6d66ec6](https://github.com/gravity-ui/eslint-config/commit/6d66ec63d3f531a4b606db7798b341e8b50155b7))
+
 ## [4.3.3](https://github.com/gravity-ui/eslint-config/compare/v4.3.2...v4.3.3) (2026-12-02)
 
 
