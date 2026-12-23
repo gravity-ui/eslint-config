@@ -17,6 +17,9 @@ const reactConfig = [
             'react-hooks/rules-of-hooks': ERROR,
             'react-hooks/exhaustive-deps': WARNING,
         },
+    },
+    {files: ['**/*.jsx']},
+    {
         languageOptions: {
             parserOptions: {
                 ecmaFeatures: {
